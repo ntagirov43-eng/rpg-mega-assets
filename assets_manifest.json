@@ -1,41 +1,81 @@
 {
-  "name": "RPG Mega Assets CDN Pack (LPC + RPG Maker MZ + DawnLike + Dungeon Crawl + Fantasy BGM/SFX)",
+  "name": "RPG Mega Assets CDN Pack (LPC MZ + DawnLike + Dungeon Crawl + Anime Portraits + 7 BGM + 124 SFX)",
   "owner": "ntagirov43-eng",
   "repo": "rpg-mega-assets",
   "cdn_base": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main",
-  "generated_utc": "2026-12-16T21:15:14Z",
+  "generated_utc": "2026-12-16T21:18:43Z",
   "counts": {
-    "audio_bgm": 3,
-    "audio_sfx": 120,
+    "audio_bgm": 7,
+    "audio_sfx": 124,
     "characters": 81,
     "fonts": 1,
     "items": 120,
     "monsters": 86,
     "parallaxes": 2,
-    "portraits": 3,
+    "portraits": 15,
     "tilesets": 62,
     "ui": 17,
-    "total_files": 495
+    "total_files": 515
   },
   "categories": {
     "audio_bgm": [
-      {
-        "path": "audio/bgm/battle.mp3",
-        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/battle.mp3",
-        "bytes": 2
-      },
       {
         "path": "audio/bgm/battleThemeA.ogg",
         "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/battleThemeA.ogg",
         "bytes": 1336940
       },
       {
+        "path": "audio/bgm/depths.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/depths.ogg",
+        "bytes": 2333929
+      },
+      {
+        "path": "audio/bgm/forest.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/forest.ogg",
+        "bytes": 974899
+      },
+      {
+        "path": "audio/bgm/interior.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/interior.ogg",
+        "bytes": 877853
+      },
+      {
         "path": "audio/bgm/peaceful-theme.ogg",
         "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/peaceful-theme.ogg",
         "bytes": 2370964
+      },
+      {
+        "path": "audio/bgm/town.mp3",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/town.mp3",
+        "bytes": 766291
+      },
+      {
+        "path": "audio/bgm/wastes.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/bgm/wastes.ogg",
+        "bytes": 1460020
       }
     ],
     "audio_sfx": [
+      {
+        "path": "audio/sfx/basic/chop.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/sfx/basic/chop.ogg",
+        "bytes": 4002
+      },
+      {
+        "path": "audio/sfx/basic/coins.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/sfx/basic/coins.ogg",
+        "bytes": 4002
+      },
+      {
+        "path": "audio/sfx/basic/metal.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/sfx/basic/metal.ogg",
+        "bytes": 4002
+      },
+      {
+        "path": "audio/sfx/basic/slice.ogg",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/sfx/basic/slice.ogg",
+        "bytes": 4002
+      },
       {
         "path": "audio/sfx/creatures/sh_fantasy_boss-roar_frost-wyrm.ogg",
         "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/audio/sfx/creatures/sh_fantasy_boss-roar_frost-wyrm.ogg",
@@ -2696,6 +2736,90 @@
         "bytes": 2696,
         "width": 192,
         "height": 192
+      },
+      {
+        "path": "portraits/vn_anime/eileen_annoyed.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_annoyed.png",
+        "bytes": 607899,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_cheerful.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_cheerful.png",
+        "bytes": 606256,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_excited.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_excited.png",
+        "bytes": 764879,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_laughing.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_laughing.png",
+        "bytes": 751480,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_neutral.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_neutral.png",
+        "bytes": 605651,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_proud.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_proud.png",
+        "bytes": 668127,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_sad.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_sad.png",
+        "bytes": 616236,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_serious.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_serious.png",
+        "bytes": 610288,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_surprised.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_surprised.png",
+        "bytes": 618264,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_swimsuit_happy.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_swimsuit_happy.png",
+        "bytes": 658670,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_uneasy.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_uneasy.png",
+        "bytes": 687410,
+        "width": 1440,
+        "height": 640
+      },
+      {
+        "path": "portraits/vn_anime/eileen_yukata_happy.png",
+        "url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/vn_anime/eileen_yukata_happy.png",
+        "bytes": 794324,
+        "width": 1440,
+        "height": 640
       }
     ],
     "tilesets": [
@@ -3256,5 +3380,5 @@
       }
     ]
   },
-  "total_mb": 11.21
+  "total_mb": 24.96
 }
