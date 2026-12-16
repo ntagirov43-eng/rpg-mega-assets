@@ -1,0 +1,2746 @@
+{
+  "repo": "ntagirov43-eng/rpg-mega-assets",
+  "cdn_base": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main",
+  "raw_base": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main",
+  "categories": {
+    "characters": [
+      {
+        "id": "carrot._0",
+        "path": "characters/carrot._0.png",
+        "size": 12015,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/carrot._0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/carrot._0.png"
+      },
+      {
+        "id": "carrot",
+        "path": "characters/carrot.png",
+        "size": 12015,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/carrot.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/carrot.png"
+      },
+      {
+        "id": "chars_lpc_medieval_320x180_6",
+        "path": "characters/chars_lpc_medieval_320x180_6.png",
+        "size": 233399,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/chars_lpc_medieval_320x180_6.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/chars_lpc_medieval_320x180_6.png"
+      },
+      {
+        "id": "chars_lpc_medieval_oga_preview",
+        "path": "characters/chars_lpc_medieval_oga_preview.png",
+        "size": 92324,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/chars_lpc_medieval_oga_preview.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/chars_lpc_medieval_oga_preview.png"
+      },
+      {
+        "id": "coriander_publish._0",
+        "path": "characters/coriander_publish._0.png",
+        "size": 16551,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/coriander_publish._0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/coriander_publish._0.png"
+      },
+      {
+        "id": "coriander_publish",
+        "path": "characters/coriander_publish.png",
+        "size": 16551,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/coriander_publish.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/coriander_publish.png"
+      },
+      {
+        "id": "hurt",
+        "path": "characters/greg/hurt.png",
+        "size": 6098,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/greg/hurt.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/greg/hurt.png"
+      },
+      {
+        "id": "idle",
+        "path": "characters/greg/idle.png",
+        "size": 6756,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/greg/idle.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/greg/idle.png"
+      },
+      {
+        "id": "run",
+        "path": "characters/greg/run.png",
+        "size": 21495,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/greg/run.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/greg/run.png"
+      },
+      {
+        "id": "shoot",
+        "path": "characters/greg/shoot.png",
+        "size": 25918,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/greg/shoot.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/greg/shoot.png"
+      },
+      {
+        "id": "slash",
+        "path": "characters/greg/slash.png",
+        "size": 17926,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/greg/slash.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/greg/slash.png"
+      },
+      {
+        "id": "spellcast",
+        "path": "characters/greg/spellcast.png",
+        "size": 16568,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/greg/spellcast.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/greg/spellcast.png"
+      },
+      {
+        "id": "walk",
+        "path": "characters/greg/walk.png",
+        "size": 21631,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/greg/walk.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/greg/walk.png"
+      },
+      {
+        "id": "malebase_32x64",
+        "path": "characters/malebase_32x64.png",
+        "size": 15485,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/malebase_32x64.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/malebase_32x64.png"
+      },
+      {
+        "id": "Pepper_publish._0",
+        "path": "characters/Pepper_publish._0.png",
+        "size": 17058,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/Pepper_publish._0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/Pepper_publish._0.png"
+      },
+      {
+        "id": "Pepper_publish",
+        "path": "characters/Pepper_publish.png",
+        "size": 17058,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/Pepper_publish.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/Pepper_publish.png"
+      },
+      {
+        "id": "hurt",
+        "path": "characters/sara/hurt.png",
+        "size": 6976,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/sara/hurt.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/sara/hurt.png"
+      },
+      {
+        "id": "idle",
+        "path": "characters/sara/idle.png",
+        "size": 7539,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/sara/idle.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/sara/idle.png"
+      },
+      {
+        "id": "run",
+        "path": "characters/sara/run.png",
+        "size": 20263,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/sara/run.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/sara/run.png"
+      },
+      {
+        "id": "shoot",
+        "path": "characters/sara/shoot.png",
+        "size": 25368,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/sara/shoot.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/sara/shoot.png"
+      },
+      {
+        "id": "slash",
+        "path": "characters/sara/slash.png",
+        "size": 17085,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/sara/slash.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/sara/slash.png"
+      },
+      {
+        "id": "spellcast",
+        "path": "characters/sara/spellcast.png",
+        "size": 16922,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/sara/spellcast.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/sara/spellcast.png"
+      },
+      {
+        "id": "walk",
+        "path": "characters/sara/walk.png",
+        "size": 19744,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/sara/walk.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/sara/walk.png"
+      },
+      {
+        "id": "hurt",
+        "path": "characters/shelby/hurt.png",
+        "size": 6666,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/shelby/hurt.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/shelby/hurt.png"
+      },
+      {
+        "id": "idle",
+        "path": "characters/shelby/idle.png",
+        "size": 8501,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/shelby/idle.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/shelby/idle.png"
+      },
+      {
+        "id": "run",
+        "path": "characters/shelby/run.png",
+        "size": 25533,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/shelby/run.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/shelby/run.png"
+      },
+      {
+        "id": "shoot",
+        "path": "characters/shelby/shoot.png",
+        "size": 26822,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/shelby/shoot.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/shelby/shoot.png"
+      },
+      {
+        "id": "slash",
+        "path": "characters/shelby/slash.png",
+        "size": 17924,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/shelby/slash.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/shelby/slash.png"
+      },
+      {
+        "id": "spellcast",
+        "path": "characters/shelby/spellcast.png",
+        "size": 16203,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/shelby/spellcast.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/shelby/spellcast.png"
+      },
+      {
+        "id": "walk",
+        "path": "characters/shelby/walk.png",
+        "size": 26619,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/shelby/walk.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/shelby/walk.png"
+      },
+      {
+        "id": "srpg_set_type1",
+        "path": "characters/srpg_set_type1.png",
+        "size": 13457,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/srpg_set_type1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/srpg_set_type1.png"
+      },
+      {
+        "id": "srpg_set_type2",
+        "path": "characters/srpg_set_type2.png",
+        "size": 16476,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/characters/srpg_set_type2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/characters/srpg_set_type2.png"
+      }
+    ],
+    "dawnlike": [
+      {
+        "id": "Aquatic0",
+        "path": "dawnlike/characters/Aquatic0.png",
+        "size": 5548,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Aquatic0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Aquatic0.png"
+      },
+      {
+        "id": "Aquatic1",
+        "path": "dawnlike/characters/Aquatic1.png",
+        "size": 5531,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Aquatic1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Aquatic1.png"
+      },
+      {
+        "id": "Avian0",
+        "path": "dawnlike/characters/Avian0.png",
+        "size": 15525,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Avian0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Avian0.png"
+      },
+      {
+        "id": "Avian1",
+        "path": "dawnlike/characters/Avian1.png",
+        "size": 14270,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Avian1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Avian1.png"
+      },
+      {
+        "id": "Cat0",
+        "path": "dawnlike/characters/Cat0.png",
+        "size": 2356,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Cat0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Cat0.png"
+      },
+      {
+        "id": "Cat1",
+        "path": "dawnlike/characters/Cat1.png",
+        "size": 2275,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Cat1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Cat1.png"
+      },
+      {
+        "id": "Demon0",
+        "path": "dawnlike/characters/Demon0.png",
+        "size": 10301,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Demon0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Demon0.png"
+      },
+      {
+        "id": "Demon1",
+        "path": "dawnlike/characters/Demon1.png",
+        "size": 9663,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Demon1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Demon1.png"
+      },
+      {
+        "id": "Dog0",
+        "path": "dawnlike/characters/Dog0.png",
+        "size": 3015,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Dog0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Dog0.png"
+      },
+      {
+        "id": "Dog1",
+        "path": "dawnlike/characters/Dog1.png",
+        "size": 2873,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Dog1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Dog1.png"
+      },
+      {
+        "id": "Elemental0",
+        "path": "dawnlike/characters/Elemental0.png",
+        "size": 10847,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Elemental0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Elemental0.png"
+      },
+      {
+        "id": "Elemental1",
+        "path": "dawnlike/characters/Elemental1.png",
+        "size": 9928,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/characters/Elemental1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/characters/Elemental1.png"
+      },
+      {
+        "id": "Ammo",
+        "path": "dawnlike/items/Ammo.png",
+        "size": 3207,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Ammo.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Ammo.png"
+      },
+      {
+        "id": "Amulet",
+        "path": "dawnlike/items/Amulet.png",
+        "size": 2106,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Amulet.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Amulet.png"
+      },
+      {
+        "id": "Armor",
+        "path": "dawnlike/items/Armor.png",
+        "size": 11933,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Armor.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Armor.png"
+      },
+      {
+        "id": "Book",
+        "path": "dawnlike/items/Book.png",
+        "size": 8094,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Book.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Book.png"
+      },
+      {
+        "id": "Boot",
+        "path": "dawnlike/items/Boot.png",
+        "size": 1900,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Boot.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Boot.png"
+      },
+      {
+        "id": "Chest0",
+        "path": "dawnlike/items/Chest0.png",
+        "size": 1924,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Chest0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Chest0.png"
+      },
+      {
+        "id": "Chest1",
+        "path": "dawnlike/items/Chest1.png",
+        "size": 1934,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Chest1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Chest1.png"
+      },
+      {
+        "id": "Flesh",
+        "path": "dawnlike/items/Flesh.png",
+        "size": 3350,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Flesh.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Flesh.png"
+      },
+      {
+        "id": "Food",
+        "path": "dawnlike/items/Food.png",
+        "size": 5967,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Food.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Food.png"
+      },
+      {
+        "id": "Glove",
+        "path": "dawnlike/items/Glove.png",
+        "size": 1090,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Glove.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Glove.png"
+      },
+      {
+        "id": "Hat",
+        "path": "dawnlike/items/Hat.png",
+        "size": 3104,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Hat.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Hat.png"
+      },
+      {
+        "id": "Key",
+        "path": "dawnlike/items/Key.png",
+        "size": 581,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/items/Key.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/items/Key.png"
+      },
+      {
+        "id": "Decor0",
+        "path": "dawnlike/objects/Decor0.png",
+        "size": 7809,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Decor0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Decor0.png"
+      },
+      {
+        "id": "Decor1",
+        "path": "dawnlike/objects/Decor1.png",
+        "size": 7850,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Decor1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Decor1.png"
+      },
+      {
+        "id": "Door0",
+        "path": "dawnlike/objects/Door0.png",
+        "size": 3277,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Door0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Door0.png"
+      },
+      {
+        "id": "Door1",
+        "path": "dawnlike/objects/Door1.png",
+        "size": 2357,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Door1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Door1.png"
+      },
+      {
+        "id": "Effect0",
+        "path": "dawnlike/objects/Effect0.png",
+        "size": 9920,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Effect0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Effect0.png"
+      },
+      {
+        "id": "Effect1",
+        "path": "dawnlike/objects/Effect1.png",
+        "size": 9026,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Effect1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Effect1.png"
+      },
+      {
+        "id": "Fence",
+        "path": "dawnlike/objects/Fence.png",
+        "size": 1900,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Fence.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Fence.png"
+      },
+      {
+        "id": "Floor",
+        "path": "dawnlike/objects/Floor.png",
+        "size": 16758,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Floor.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Floor.png"
+      },
+      {
+        "id": "Ground0",
+        "path": "dawnlike/objects/Ground0.png",
+        "size": 3497,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Ground0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Ground0.png"
+      },
+      {
+        "id": "Ground1",
+        "path": "dawnlike/objects/Ground1.png",
+        "size": 3488,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Ground1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Ground1.png"
+      },
+      {
+        "id": "Hill0",
+        "path": "dawnlike/objects/Hill0.png",
+        "size": 6565,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Hill0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Hill0.png"
+      },
+      {
+        "id": "Hill1",
+        "path": "dawnlike/objects/Hill1.png",
+        "size": 6562,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dawnlike/objects/Hill1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dawnlike/objects/Hill1.png"
+      }
+    ],
+    "dc32": [
+      {
+        "id": "acid_venom",
+        "path": "dc32/effect/acid_venom.png",
+        "size": 1040,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/acid_venom.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/acid_venom.png"
+      },
+      {
+        "id": "arrow_0",
+        "path": "dc32/effect/arrow_0.png",
+        "size": 233,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_0.png"
+      },
+      {
+        "id": "arrow_1",
+        "path": "dc32/effect/arrow_1.png",
+        "size": 261,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_1.png"
+      },
+      {
+        "id": "arrow_2",
+        "path": "dc32/effect/arrow_2.png",
+        "size": 237,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_2.png"
+      },
+      {
+        "id": "arrow_3",
+        "path": "dc32/effect/arrow_3.png",
+        "size": 276,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_3.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_3.png"
+      },
+      {
+        "id": "arrow_4",
+        "path": "dc32/effect/arrow_4.png",
+        "size": 209,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_4.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_4.png"
+      },
+      {
+        "id": "arrow_5",
+        "path": "dc32/effect/arrow_5.png",
+        "size": 253,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_5.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_5.png"
+      },
+      {
+        "id": "arrow_6",
+        "path": "dc32/effect/arrow_6.png",
+        "size": 239,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_6.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_6.png"
+      },
+      {
+        "id": "arrow_7",
+        "path": "dc32/effect/arrow_7.png",
+        "size": 269,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/arrow_7.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/arrow_7.png"
+      },
+      {
+        "id": "cloud_acid_0",
+        "path": "dc32/effect/cloud_acid_0.png",
+        "size": 506,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_acid_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_acid_0.png"
+      },
+      {
+        "id": "cloud_acid_1",
+        "path": "dc32/effect/cloud_acid_1.png",
+        "size": 628,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_acid_1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_acid_1.png"
+      },
+      {
+        "id": "cloud_acid_2",
+        "path": "dc32/effect/cloud_acid_2.png",
+        "size": 684,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_acid_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_acid_2.png"
+      },
+      {
+        "id": "cloud_black_smoke",
+        "path": "dc32/effect/cloud_black_smoke.png",
+        "size": 795,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_black_smoke.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_black_smoke.png"
+      },
+      {
+        "id": "cloud_blue_smoke",
+        "path": "dc32/effect/cloud_blue_smoke.png",
+        "size": 802,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_blue_smoke.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_blue_smoke.png"
+      },
+      {
+        "id": "cloud_calc_dust_0",
+        "path": "dc32/effect/cloud_calc_dust_0.png",
+        "size": 1764,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_calc_dust_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_calc_dust_0.png"
+      },
+      {
+        "id": "cloud_calc_dust_1",
+        "path": "dc32/effect/cloud_calc_dust_1.png",
+        "size": 1715,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_calc_dust_1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_calc_dust_1.png"
+      },
+      {
+        "id": "cloud_calc_dust_2",
+        "path": "dc32/effect/cloud_calc_dust_2.png",
+        "size": 1582,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_calc_dust_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_calc_dust_2.png"
+      },
+      {
+        "id": "cloud_calc_dust_3",
+        "path": "dc32/effect/cloud_calc_dust_3.png",
+        "size": 2815,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_calc_dust_3.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_calc_dust_3.png"
+      },
+      {
+        "id": "cloud_chaos_1",
+        "path": "dc32/effect/cloud_chaos_1.png",
+        "size": 1641,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_chaos_1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_chaos_1.png"
+      },
+      {
+        "id": "cloud_chaos_2",
+        "path": "dc32/effect/cloud_chaos_2.png",
+        "size": 1676,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/effect/cloud_chaos_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/effect/cloud_chaos_2.png"
+      },
+      {
+        "id": "amulet_artefact_urand_air_new",
+        "path": "dc32/item/amulet_artefact_urand_air_new.png",
+        "size": 386,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_air_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_air_new.png"
+      },
+      {
+        "id": "amulet_artefact_urand_air_old",
+        "path": "dc32/item/amulet_artefact_urand_air_old.png",
+        "size": 650,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_air_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_air_old.png"
+      },
+      {
+        "id": "amulet_artefact_urand_bloodlust_new",
+        "path": "dc32/item/amulet_artefact_urand_bloodlust_new.png",
+        "size": 372,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_bloodlust_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_bloodlust_new.png"
+      },
+      {
+        "id": "amulet_artefact_urand_bloodlust_old",
+        "path": "dc32/item/amulet_artefact_urand_bloodlust_old.png",
+        "size": 675,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_bloodlust_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_bloodlust_old.png"
+      },
+      {
+        "id": "amulet_artefact_urand_brooch_of_shielding_new",
+        "path": "dc32/item/amulet_artefact_urand_brooch_of_shielding_new.png",
+        "size": 398,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_brooch_of_shielding_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_brooch_of_shielding_new.png"
+      },
+      {
+        "id": "amulet_artefact_urand_brooch_of_shielding_old",
+        "path": "dc32/item/amulet_artefact_urand_brooch_of_shielding_old.png",
+        "size": 614,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_brooch_of_shielding_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_brooch_of_shielding_old.png"
+      },
+      {
+        "id": "amulet_artefact_urand_cekugob_new",
+        "path": "dc32/item/amulet_artefact_urand_cekugob_new.png",
+        "size": 394,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_cekugob_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_cekugob_new.png"
+      },
+      {
+        "id": "amulet_artefact_urand_cekugob_old",
+        "path": "dc32/item/amulet_artefact_urand_cekugob_old.png",
+        "size": 849,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_cekugob_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_cekugob_old.png"
+      },
+      {
+        "id": "amulet_artefact_urand_finger",
+        "path": "dc32/item/amulet_artefact_urand_finger.png",
+        "size": 372,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_finger.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_finger.png"
+      },
+      {
+        "id": "amulet_artefact_urand_four_winds_new",
+        "path": "dc32/item/amulet_artefact_urand_four_winds_new.png",
+        "size": 365,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_four_winds_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_four_winds_new.png"
+      },
+      {
+        "id": "amulet_artefact_urand_four_winds_old",
+        "path": "dc32/item/amulet_artefact_urand_four_winds_old.png",
+        "size": 796,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_four_winds_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_four_winds_old.png"
+      },
+      {
+        "id": "amulet_artefact_urand_vitality",
+        "path": "dc32/item/amulet_artefact_urand_vitality.png",
+        "size": 389,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_artefact_urand_vitality.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_artefact_urand_vitality.png"
+      },
+      {
+        "id": "amulet_bone_gray",
+        "path": "dc32/item/amulet_bone_gray.png",
+        "size": 849,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_bone_gray.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_bone_gray.png"
+      },
+      {
+        "id": "amulet_cameo_blue",
+        "path": "dc32/item/amulet_cameo_blue.png",
+        "size": 778,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_cameo_blue.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_cameo_blue.png"
+      },
+      {
+        "id": "amulet_cameo_orange",
+        "path": "dc32/item/amulet_cameo_orange.png",
+        "size": 804,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_cameo_orange.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_cameo_orange.png"
+      },
+      {
+        "id": "amulet_celtic_blue",
+        "path": "dc32/item/amulet_celtic_blue.png",
+        "size": 788,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_celtic_blue.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_celtic_blue.png"
+      },
+      {
+        "id": "amulet_celtic_red",
+        "path": "dc32/item/amulet_celtic_red.png",
+        "size": 794,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_celtic_red.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_celtic_red.png"
+      },
+      {
+        "id": "amulet_celtic_yellow",
+        "path": "dc32/item/amulet_celtic_yellow.png",
+        "size": 805,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_celtic_yellow.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_celtic_yellow.png"
+      },
+      {
+        "id": "amulet_crystal_green",
+        "path": "dc32/item/amulet_crystal_green.png",
+        "size": 517,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_crystal_green.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_crystal_green.png"
+      },
+      {
+        "id": "amulet_crystal_red",
+        "path": "dc32/item/amulet_crystal_red.png",
+        "size": 520,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_crystal_red.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_crystal_red.png"
+      },
+      {
+        "id": "amulet_crystal_white",
+        "path": "dc32/item/amulet_crystal_white.png",
+        "size": 545,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_crystal_white.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_crystal_white.png"
+      },
+      {
+        "id": "amulet_cylinder_gray",
+        "path": "dc32/item/amulet_cylinder_gray.png",
+        "size": 678,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_cylinder_gray.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_cylinder_gray.png"
+      },
+      {
+        "id": "amulet_eye_cyan",
+        "path": "dc32/item/amulet_eye_cyan.png",
+        "size": 761,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_eye_cyan.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_eye_cyan.png"
+      },
+      {
+        "id": "amulet_eye_green",
+        "path": "dc32/item/amulet_eye_green.png",
+        "size": 638,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_eye_green.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_eye_green.png"
+      },
+      {
+        "id": "amulet_eye_magenta",
+        "path": "dc32/item/amulet_eye_magenta.png",
+        "size": 686,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_eye_magenta.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_eye_magenta.png"
+      },
+      {
+        "id": "amulet_face_1_gold",
+        "path": "dc32/item/amulet_face_1_gold.png",
+        "size": 771,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_face_1_gold.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_face_1_gold.png"
+      },
+      {
+        "id": "amulet_face_2",
+        "path": "dc32/item/amulet_face_2.png",
+        "size": 905,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_face_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_face_2.png"
+      },
+      {
+        "id": "amulet_penta_green",
+        "path": "dc32/item/amulet_penta_green.png",
+        "size": 871,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_penta_green.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_penta_green.png"
+      },
+      {
+        "id": "amulet_penta_orange",
+        "path": "dc32/item/amulet_penta_orange.png",
+        "size": 867,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_penta_orange.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_penta_orange.png"
+      },
+      {
+        "id": "amulet_ring_cyan",
+        "path": "dc32/item/amulet_ring_cyan.png",
+        "size": 674,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_ring_cyan.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_ring_cyan.png"
+      },
+      {
+        "id": "amulet_ring_green",
+        "path": "dc32/item/amulet_ring_green.png",
+        "size": 643,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_ring_green.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_ring_green.png"
+      },
+      {
+        "id": "amulet_ring_red",
+        "path": "dc32/item/amulet_ring_red.png",
+        "size": 684,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_ring_red.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_ring_red.png"
+      },
+      {
+        "id": "amulet_stone_1_cyan",
+        "path": "dc32/item/amulet_stone_1_cyan.png",
+        "size": 612,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_1_cyan.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_1_cyan.png"
+      },
+      {
+        "id": "amulet_stone_1_green",
+        "path": "dc32/item/amulet_stone_1_green.png",
+        "size": 507,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_1_green.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_1_green.png"
+      },
+      {
+        "id": "amulet_stone_1_pink",
+        "path": "dc32/item/amulet_stone_1_pink.png",
+        "size": 614,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_1_pink.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_1_pink.png"
+      },
+      {
+        "id": "amulet_stone_2_blue",
+        "path": "dc32/item/amulet_stone_2_blue.png",
+        "size": 716,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_2_blue.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_2_blue.png"
+      },
+      {
+        "id": "amulet_stone_2_green",
+        "path": "dc32/item/amulet_stone_2_green.png",
+        "size": 746,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_2_green.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_2_green.png"
+      },
+      {
+        "id": "amulet_stone_2_red",
+        "path": "dc32/item/amulet_stone_2_red.png",
+        "size": 748,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_2_red.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_2_red.png"
+      },
+      {
+        "id": "amulet_stone_3_blue",
+        "path": "dc32/item/amulet_stone_3_blue.png",
+        "size": 716,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_3_blue.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_3_blue.png"
+      },
+      {
+        "id": "amulet_stone_3_green",
+        "path": "dc32/item/amulet_stone_3_green.png",
+        "size": 786,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/item/amulet_stone_3_green.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/item/amulet_stone_3_green.png"
+      },
+      {
+        "id": "aberration_unseen_horror_new",
+        "path": "dc32/monster/aberration_unseen_horror_new.png",
+        "size": 684,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/aberration_unseen_horror_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/aberration_unseen_horror_new.png"
+      },
+      {
+        "id": "aberration_unseen_horror_old",
+        "path": "dc32/monster/aberration_unseen_horror_old.png",
+        "size": 779,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/aberration_unseen_horror_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/aberration_unseen_horror_old.png"
+      },
+      {
+        "id": "abyss_ancient_zyme",
+        "path": "dc32/monster/abyss_ancient_zyme.png",
+        "size": 367,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_ancient_zyme.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_ancient_zyme.png"
+      },
+      {
+        "id": "abyss_apocalypse_crab",
+        "path": "dc32/monster/abyss_apocalypse_crab.png",
+        "size": 1183,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_apocalypse_crab.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_apocalypse_crab.png"
+      },
+      {
+        "id": "abyss_lurking_horror",
+        "path": "dc32/monster/abyss_lurking_horror.png",
+        "size": 404,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_lurking_horror.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_lurking_horror.png"
+      },
+      {
+        "id": "abyss_silver_star",
+        "path": "dc32/monster/abyss_silver_star.png",
+        "size": 357,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_silver_star.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_silver_star.png"
+      },
+      {
+        "id": "abyss_starcursed_mass",
+        "path": "dc32/monster/abyss_starcursed_mass.png",
+        "size": 469,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_starcursed_mass.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_starcursed_mass.png"
+      },
+      {
+        "id": "abyss_tentacled_starspawn",
+        "path": "dc32/monster/abyss_tentacled_starspawn.png",
+        "size": 443,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_tentacled_starspawn.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_tentacled_starspawn.png"
+      },
+      {
+        "id": "abyss_worldbinder",
+        "path": "dc32/monster/abyss_worldbinder.png",
+        "size": 3154,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_worldbinder.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_worldbinder.png"
+      },
+      {
+        "id": "abyss_wretched_star",
+        "path": "dc32/monster/abyss_wretched_star.png",
+        "size": 2335,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/abyss_wretched_star.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/abyss_wretched_star.png"
+      },
+      {
+        "id": "amorphous_acid_blob",
+        "path": "dc32/monster/amorphous_acid_blob.png",
+        "size": 763,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_acid_blob.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_acid_blob.png"
+      },
+      {
+        "id": "amorphous_azure_jelly_new",
+        "path": "dc32/monster/amorphous_azure_jelly_new.png",
+        "size": 423,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_azure_jelly_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_azure_jelly_new.png"
+      },
+      {
+        "id": "amorphous_azure_jelly_old",
+        "path": "dc32/monster/amorphous_azure_jelly_old.png",
+        "size": 828,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_azure_jelly_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_azure_jelly_old.png"
+      },
+      {
+        "id": "amorphous_death_ooze_new",
+        "path": "dc32/monster/amorphous_death_ooze_new.png",
+        "size": 1052,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_death_ooze_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_death_ooze_new.png"
+      },
+      {
+        "id": "amorphous_death_ooze_old",
+        "path": "dc32/monster/amorphous_death_ooze_old.png",
+        "size": 512,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_death_ooze_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_death_ooze_old.png"
+      },
+      {
+        "id": "amorphous_jelly",
+        "path": "dc32/monster/amorphous_jelly.png",
+        "size": 504,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_jelly.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_jelly.png"
+      },
+      {
+        "id": "amorphous_ooze_new",
+        "path": "dc32/monster/amorphous_ooze_new.png",
+        "size": 1117,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_ooze_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_ooze_new.png"
+      },
+      {
+        "id": "amorphous_ooze_old",
+        "path": "dc32/monster/amorphous_ooze_old.png",
+        "size": 542,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/amorphous_ooze_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/amorphous_ooze_old.png"
+      },
+      {
+        "id": "angel",
+        "path": "dc32/monster/angel.png",
+        "size": 1167,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/angel.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/angel.png"
+      },
+      {
+        "id": "animals_adder",
+        "path": "dc32/monster/animals_adder.png",
+        "size": 641,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_adder.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_adder.png"
+      },
+      {
+        "id": "animals_alligator",
+        "path": "dc32/monster/animals_alligator.png",
+        "size": 730,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_alligator.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_alligator.png"
+      },
+      {
+        "id": "animals_alligator_baby",
+        "path": "dc32/monster/animals_alligator_baby.png",
+        "size": 1168,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_alligator_baby.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_alligator_baby.png"
+      },
+      {
+        "id": "animals_alligator_snapping_turtle_new",
+        "path": "dc32/monster/animals_alligator_snapping_turtle_new.png",
+        "size": 391,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_alligator_snapping_turtle_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_alligator_snapping_turtle_new.png"
+      },
+      {
+        "id": "animals_alligator_snapping_turtle_old",
+        "path": "dc32/monster/animals_alligator_snapping_turtle_old.png",
+        "size": 1521,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_alligator_snapping_turtle_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_alligator_snapping_turtle_old.png"
+      },
+      {
+        "id": "animals_alligator_snapping_turtle_shell",
+        "path": "dc32/monster/animals_alligator_snapping_turtle_shell.png",
+        "size": 309,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_alligator_snapping_turtle_shell.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_alligator_snapping_turtle_shell.png"
+      },
+      {
+        "id": "animals_anaconda_new",
+        "path": "dc32/monster/animals_anaconda_new.png",
+        "size": 375,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_anaconda_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_anaconda_new.png"
+      },
+      {
+        "id": "animals_anaconda_old",
+        "path": "dc32/monster/animals_anaconda_old.png",
+        "size": 1398,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_anaconda_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_anaconda_old.png"
+      },
+      {
+        "id": "animals_ball_python",
+        "path": "dc32/monster/animals_ball_python.png",
+        "size": 361,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_ball_python.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_ball_python.png"
+      },
+      {
+        "id": "animals_basilisk",
+        "path": "dc32/monster/animals_basilisk.png",
+        "size": 417,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_basilisk.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_basilisk.png"
+      },
+      {
+        "id": "animals_bat",
+        "path": "dc32/monster/animals_bat.png",
+        "size": 435,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_bat.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_bat.png"
+      },
+      {
+        "id": "animals_bear",
+        "path": "dc32/monster/animals_bear.png",
+        "size": 567,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_bear.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_bear.png"
+      },
+      {
+        "id": "animals_big_fish",
+        "path": "dc32/monster/animals_big_fish.png",
+        "size": 840,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_big_fish.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_big_fish.png"
+      },
+      {
+        "id": "animals_black_bear_new",
+        "path": "dc32/monster/animals_black_bear_new.png",
+        "size": 341,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_black_bear_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_black_bear_new.png"
+      },
+      {
+        "id": "animals_black_bear_old",
+        "path": "dc32/monster/animals_black_bear_old.png",
+        "size": 591,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_black_bear_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_black_bear_old.png"
+      },
+      {
+        "id": "animals_black_mamba_new",
+        "path": "dc32/monster/animals_black_mamba_new.png",
+        "size": 387,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_black_mamba_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_black_mamba_new.png"
+      },
+      {
+        "id": "animals_black_mamba_old",
+        "path": "dc32/monster/animals_black_mamba_old.png",
+        "size": 812,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_black_mamba_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_black_mamba_old.png"
+      },
+      {
+        "id": "animals_black_sheep",
+        "path": "dc32/monster/animals_black_sheep.png",
+        "size": 928,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_black_sheep.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_black_sheep.png"
+      },
+      {
+        "id": "animals_blink_frog_new",
+        "path": "dc32/monster/animals_blink_frog_new.png",
+        "size": 398,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_blink_frog_new.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_blink_frog_new.png"
+      },
+      {
+        "id": "animals_blink_frog_old",
+        "path": "dc32/monster/animals_blink_frog_old.png",
+        "size": 747,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_blink_frog_old.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_blink_frog_old.png"
+      },
+      {
+        "id": "animals_boring_beetle",
+        "path": "dc32/monster/animals_boring_beetle.png",
+        "size": 827,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/dc32/monster/animals_boring_beetle.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/dc32/monster/animals_boring_beetle.png"
+      }
+    ],
+    "monsters": [
+      {
+        "id": "darksoldierprev",
+        "path": "monsters/darksoldierprev.png",
+        "size": 2236,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/darksoldierprev.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/darksoldierprev.png"
+      },
+      {
+        "id": "darksoldiersheetupdate",
+        "path": "monsters/darksoldiersheetupdate.png",
+        "size": 19773,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/darksoldiersheetupdate.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/darksoldiersheetupdate.png"
+      },
+      {
+        "id": "darksoldiersheetupdate_0",
+        "path": "monsters/darksoldiersheetupdate_0.png",
+        "size": 19773,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/darksoldiersheetupdate_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/darksoldiersheetupdate_0.png"
+      },
+      {
+        "id": "DENZI_CC0_32x48_monsters",
+        "path": "monsters/DENZI_CC0_32x48_monsters.png",
+        "size": 53101,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/DENZI_CC0_32x48_monsters.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/DENZI_CC0_32x48_monsters.png"
+      },
+      {
+        "id": "attack",
+        "path": "monsters/wolf/attack.png",
+        "size": 9120,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/wolf/attack.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/wolf/attack.png"
+      },
+      {
+        "id": "damage",
+        "path": "monsters/wolf/damage.png",
+        "size": 7314,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/wolf/damage.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/wolf/damage.png"
+      },
+      {
+        "id": "death",
+        "path": "monsters/wolf/death.png",
+        "size": 8707,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/wolf/death.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/wolf/death.png"
+      },
+      {
+        "id": "howl",
+        "path": "monsters/wolf/howl.png",
+        "size": 8671,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/wolf/howl.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/wolf/howl.png"
+      },
+      {
+        "id": "idle",
+        "path": "monsters/wolf/idle.png",
+        "size": 4455,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/wolf/idle.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/wolf/idle.png"
+      },
+      {
+        "id": "run",
+        "path": "monsters/wolf/run.png",
+        "size": 9438,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/wolf/run.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/wolf/run.png"
+      },
+      {
+        "id": "walk",
+        "path": "monsters/wolf/walk.png",
+        "size": 8943,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/monsters/wolf/walk.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/monsters/wolf/walk.png"
+      }
+    ],
+    "music": [
+      {
+        "id": "01_juhani_junkala_-_gt_-_ice_hearts_frozen_fire_1",
+        "path": "music/01_juhani_junkala_-_gt_-_ice_hearts_frozen_fire_1.mp3",
+        "size": 1589206,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/01_juhani_junkala_-_gt_-_ice_hearts_frozen_fire_1.mp3",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/01_juhani_junkala_-_gt_-_ice_hearts_frozen_fire_1.mp3"
+      },
+      {
+        "id": "02_juhani_junkala_-_gt_-_anthem_1",
+        "path": "music/02_juhani_junkala_-_gt_-_anthem_1.mp3",
+        "size": 1410430,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/02_juhani_junkala_-_gt_-_anthem_1.mp3",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/02_juhani_junkala_-_gt_-_anthem_1.mp3"
+      },
+      {
+        "id": "Bleed_s_March",
+        "path": "music/Bleed_s_March.mp3",
+        "size": 1688957,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/Bleed_s_March.mp3",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/Bleed_s_March.mp3"
+      },
+      {
+        "id": "guild_forest",
+        "path": "music/guild_forest.ogg",
+        "size": 974899,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/guild_forest.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/guild_forest.ogg"
+      },
+      {
+        "id": "guild_interior",
+        "path": "music/guild_interior.ogg",
+        "size": 877853,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/guild_interior.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/guild_interior.ogg"
+      },
+      {
+        "id": "guild_town",
+        "path": "music/guild_town.mp3",
+        "size": 766291,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/guild_town.mp3",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/guild_town.mp3"
+      },
+      {
+        "id": "guild_wastes",
+        "path": "music/guild_wastes.ogg",
+        "size": 1460020,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/guild_wastes.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/guild_wastes.ogg"
+      },
+      {
+        "id": "lpc_battleThemeA",
+        "path": "music/lpc_battleThemeA.ogg",
+        "size": 1336940,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/lpc_battleThemeA.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/lpc_battleThemeA.ogg"
+      },
+      {
+        "id": "Sandy_Postage",
+        "path": "music/Sandy_Postage.ogg",
+        "size": 2153845,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/Sandy_Postage.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/Sandy_Postage.ogg"
+      },
+      {
+        "id": "Special_Delivery_0",
+        "path": "music/Special_Delivery_0.ogg",
+        "size": 928843,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/music/Special_Delivery_0.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/music/Special_Delivery_0.ogg"
+      }
+    ],
+    "objects": [
+      {
+        "id": "Amulet071007",
+        "path": "objects/Amulet071007.png",
+        "size": 994450,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/Amulet071007.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/Amulet071007.png"
+      },
+      {
+        "id": "BombExploding",
+        "path": "objects/BombExploding.png",
+        "size": 7576,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/BombExploding.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/BombExploding.png"
+      },
+      {
+        "id": "CampFire_0",
+        "path": "objects/CampFire_0.png",
+        "size": 8906,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/CampFire_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/CampFire_0.png"
+      },
+      {
+        "id": "CampFireFinished",
+        "path": "objects/CampFireFinished.png",
+        "size": 8754,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/CampFireFinished.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/CampFireFinished.png"
+      },
+      {
+        "id": "NewCampFire_0",
+        "path": "objects/NewCampFire_0.png",
+        "size": 12601,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/NewCampFire_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/NewCampFire_0.png"
+      },
+      {
+        "id": "NewerCampFire",
+        "path": "objects/NewerCampFire.png",
+        "size": 8743,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/NewerCampFire.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/NewerCampFire.png"
+      },
+      {
+        "id": "NewerCampFire_2",
+        "path": "objects/NewerCampFire_2.png",
+        "size": 8743,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/NewerCampFire_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/NewerCampFire_2.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_Amulet071007",
+        "path": "objects/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_Amulet071007.png",
+        "size": 994450,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_Amulet071007.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_Amulet071007.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_BombExploding",
+        "path": "objects/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_BombExploding.png",
+        "size": 7576,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/objects/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_BombExploding.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/objects/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_BombExploding.png"
+      }
+    ],
+    "portraits": [
+      {
+        "id": "LPCportrait1",
+        "path": "portraits/LPCportrait1.png",
+        "size": 306448,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/LPCportrait1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/LPCportrait1.png"
+      },
+      {
+        "id": "LPCportrait10",
+        "path": "portraits/LPCportrait10.png",
+        "size": 352356,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/LPCportrait10.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/LPCportrait10.png"
+      },
+      {
+        "id": "LPCportrait11",
+        "path": "portraits/LPCportrait11.png",
+        "size": 352275,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/LPCportrait11.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/LPCportrait11.png"
+      },
+      {
+        "id": "LPCportrait2",
+        "path": "portraits/LPCportrait2.png",
+        "size": 353715,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/LPCportrait2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/LPCportrait2.png"
+      },
+      {
+        "id": "LPCportrait22",
+        "path": "portraits/LPCportrait22.png",
+        "size": 286529,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/LPCportrait22.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/LPCportrait22.png"
+      },
+      {
+        "id": "LPCportrait23_0",
+        "path": "portraits/LPCportrait23_0.png",
+        "size": 310250,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/LPCportrait23_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/LPCportrait23_0.png"
+      },
+      {
+        "id": "portrait21",
+        "path": "portraits/portrait21.png",
+        "size": 414057,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/portrait21.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/portrait21.png"
+      },
+      {
+        "id": "portrait24",
+        "path": "portraits/portrait24.png",
+        "size": 311085,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/portrait24.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/portrait24.png"
+      },
+      {
+        "id": "portrait25",
+        "path": "portraits/portrait25.png",
+        "size": 301710,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/portraits/portrait25.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/portraits/portrait25.png"
+      }
+    ],
+    "sfx": [
+      {
+        "id": "sh_fantasy_boss-roar_frost-wyrm",
+        "path": "sfx/creatures/sh_fantasy_boss-roar_frost-wyrm.ogg",
+        "size": 9570,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/creatures/sh_fantasy_boss-roar_frost-wyrm.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/creatures/sh_fantasy_boss-roar_frost-wyrm.ogg"
+      },
+      {
+        "id": "sh_fantasy_creature-fall_husk",
+        "path": "sfx/creatures/sh_fantasy_creature-fall_husk.ogg",
+        "size": 10152,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/creatures/sh_fantasy_creature-fall_husk.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/creatures/sh_fantasy_creature-fall_husk.ogg"
+      },
+      {
+        "id": "sh_fantasy_goblin-hurt_short-grunt",
+        "path": "sfx/creatures/sh_fantasy_goblin-hurt_short-grunt.ogg",
+        "size": 9853,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/creatures/sh_fantasy_goblin-hurt_short-grunt.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/creatures/sh_fantasy_goblin-hurt_short-grunt.ogg"
+      },
+      {
+        "id": "sh_fantasy_skeleton-break_fingers",
+        "path": "sfx/creatures/sh_fantasy_skeleton-break_fingers.ogg",
+        "size": 15238,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/creatures/sh_fantasy_skeleton-break_fingers.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/creatures/sh_fantasy_skeleton-break_fingers.ogg"
+      },
+      {
+        "id": "sh_fantasy_slime-bounce_fresh",
+        "path": "sfx/creatures/sh_fantasy_slime-bounce_fresh.ogg",
+        "size": 12490,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/creatures/sh_fantasy_slime-bounce_fresh.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/creatures/sh_fantasy_slime-bounce_fresh.ogg"
+      },
+      {
+        "id": "sh_fantasy_slime-burst_caustic-burst",
+        "path": "sfx/creatures/sh_fantasy_slime-burst_caustic-burst.ogg",
+        "size": 10457,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/creatures/sh_fantasy_slime-burst_caustic-burst.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/creatures/sh_fantasy_slime-burst_caustic-burst.ogg"
+      },
+      {
+        "id": "sh_fantasy_iron-gate_opening",
+        "path": "sfx/dungeon/sh_fantasy_iron-gate_opening.ogg",
+        "size": 12514,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/dungeon/sh_fantasy_iron-gate_opening.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/dungeon/sh_fantasy_iron-gate_opening.ogg"
+      },
+      {
+        "id": "sh_fantasy_iron-latch_barred-lid",
+        "path": "sfx/dungeon/sh_fantasy_iron-latch_barred-lid.ogg",
+        "size": 14163,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/dungeon/sh_fantasy_iron-latch_barred-lid.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/dungeon/sh_fantasy_iron-latch_barred-lid.ogg"
+      },
+      {
+        "id": "sh_fantasy_key-turn_iron-key",
+        "path": "sfx/dungeon/sh_fantasy_key-turn_iron-key.ogg",
+        "size": 12152,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/dungeon/sh_fantasy_key-turn_iron-key.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/dungeon/sh_fantasy_key-turn_iron-key.ogg"
+      },
+      {
+        "id": "sh_fantasy_pressure-plate_chain-release",
+        "path": "sfx/dungeon/sh_fantasy_pressure-plate_chain-release.ogg",
+        "size": 12687,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/dungeon/sh_fantasy_pressure-plate_chain-release.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/dungeon/sh_fantasy_pressure-plate_chain-release.ogg"
+      },
+      {
+        "id": "sh_fantasy_trap-trigger_spring-blade",
+        "path": "sfx/dungeon/sh_fantasy_trap-trigger_spring-blade.ogg",
+        "size": 12810,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/dungeon/sh_fantasy_trap-trigger_spring-blade.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/dungeon/sh_fantasy_trap-trigger_spring-blade.ogg"
+      },
+      {
+        "id": "sh_fantasy_wood-chest_pine",
+        "path": "sfx/dungeon/sh_fantasy_wood-chest_pine.ogg",
+        "size": 13369,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/dungeon/sh_fantasy_wood-chest_pine.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/dungeon/sh_fantasy_wood-chest_pine.ogg"
+      },
+      {
+        "id": "sh_fantasy_arcane-pulse_wisp",
+        "path": "sfx/elements/sh_fantasy_arcane-pulse_wisp.ogg",
+        "size": 13674,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/elements/sh_fantasy_arcane-pulse_wisp.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/elements/sh_fantasy_arcane-pulse_wisp.ogg"
+      },
+      {
+        "id": "sh_fantasy_fire-charge_torch",
+        "path": "sfx/elements/sh_fantasy_fire-charge_torch.ogg",
+        "size": 13128,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/elements/sh_fantasy_fire-charge_torch.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/elements/sh_fantasy_fire-charge_torch.ogg"
+      },
+      {
+        "id": "sh_fantasy_fireball-burst_molten-core",
+        "path": "sfx/elements/sh_fantasy_fireball-burst_molten-core.ogg",
+        "size": 9016,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/elements/sh_fantasy_fireball-burst_molten-core.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/elements/sh_fantasy_fireball-burst_molten-core.ogg"
+      },
+      {
+        "id": "sh_fantasy_ice-fracture_chips",
+        "path": "sfx/elements/sh_fantasy_ice-fracture_chips.ogg",
+        "size": 14851,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/elements/sh_fantasy_ice-fracture_chips.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/elements/sh_fantasy_ice-fracture_chips.ogg"
+      },
+      {
+        "id": "sh_fantasy_ice-gather_glacier",
+        "path": "sfx/elements/sh_fantasy_ice-gather_glacier.ogg",
+        "size": 25530,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/elements/sh_fantasy_ice-gather_glacier.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/elements/sh_fantasy_ice-gather_glacier.ogg"
+      },
+      {
+        "id": "sh_fantasy_lightning-strike_storm-rod",
+        "path": "sfx/elements/sh_fantasy_lightning-strike_storm-rod.ogg",
+        "size": 11593,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/elements/sh_fantasy_lightning-strike_storm-rod.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/elements/sh_fantasy_lightning-strike_storm-rod.ogg"
+      },
+      {
+        "id": "sh_fantasy_campfire_bark-flare",
+        "path": "sfx/gathering/sh_fantasy_campfire_bark-flare.ogg",
+        "size": 20781,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/gathering/sh_fantasy_campfire_bark-flare.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/gathering/sh_fantasy_campfire_bark-flare.ogg"
+      },
+      {
+        "id": "sh_fantasy_cast-line_reed-bank",
+        "path": "sfx/gathering/sh_fantasy_cast-line_reed-bank.ogg",
+        "size": 19234,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/gathering/sh_fantasy_cast-line_reed-bank.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/gathering/sh_fantasy_cast-line_reed-bank.ogg"
+      },
+      {
+        "id": "sh_fantasy_chop-tree_ancient-trunk",
+        "path": "sfx/gathering/sh_fantasy_chop-tree_ancient-trunk.ogg",
+        "size": 11409,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/gathering/sh_fantasy_chop-tree_ancient-trunk.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/gathering/sh_fantasy_chop-tree_ancient-trunk.ogg"
+      },
+      {
+        "id": "sh_fantasy_hook-fish_minnow",
+        "path": "sfx/gathering/sh_fantasy_hook-fish_minnow.ogg",
+        "size": 15776,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/gathering/sh_fantasy_hook-fish_minnow.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/gathering/sh_fantasy_hook-fish_minnow.ogg"
+      },
+      {
+        "id": "sh_fantasy_mine-ore_slate",
+        "path": "sfx/gathering/sh_fantasy_mine-ore_slate.ogg",
+        "size": 9207,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/gathering/sh_fantasy_mine-ore_slate.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/gathering/sh_fantasy_mine-ore_slate.ogg"
+      },
+      {
+        "id": "sh_fantasy_smith-work_anvil-hit",
+        "path": "sfx/gathering/sh_fantasy_smith-work_anvil-hit.ogg",
+        "size": 10355,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/gathering/sh_fantasy_smith-work_anvil-hit.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/gathering/sh_fantasy_smith-work_anvil-hit.ogg"
+      },
+      {
+        "id": "sh_fantasy_armor-ricochet_brass",
+        "path": "sfx/hits/sh_fantasy_armor-ricochet_brass.ogg",
+        "size": 8767,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/hits/sh_fantasy_armor-ricochet_brass.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/hits/sh_fantasy_armor-ricochet_brass.ogg"
+      },
+      {
+        "id": "sh_fantasy_blade-hit_heavy-hit",
+        "path": "sfx/hits/sh_fantasy_blade-hit_heavy-hit.ogg",
+        "size": 8314,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/hits/sh_fantasy_blade-hit_heavy-hit.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/hits/sh_fantasy_blade-hit_heavy-hit.ogg"
+      },
+      {
+        "id": "sh_fantasy_blunt-hit_leather",
+        "path": "sfx/hits/sh_fantasy_blunt-hit_leather.ogg",
+        "size": 6198,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/hits/sh_fantasy_blunt-hit_leather.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/hits/sh_fantasy_blunt-hit_leather.ogg"
+      },
+      {
+        "id": "sh_fantasy_critical-hit_steel-burst",
+        "path": "sfx/hits/sh_fantasy_critical-hit_steel-burst.ogg",
+        "size": 9070,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/hits/sh_fantasy_critical-hit_steel-burst.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/hits/sh_fantasy_critical-hit_steel-burst.ogg"
+      },
+      {
+        "id": "sh_fantasy_knockdown_stone",
+        "path": "sfx/hits/sh_fantasy_knockdown_stone.ogg",
+        "size": 15099,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/hits/sh_fantasy_knockdown_stone.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/hits/sh_fantasy_knockdown_stone.ogg"
+      },
+      {
+        "id": "sh_fantasy_stagger_armor-stumble",
+        "path": "sfx/hits/sh_fantasy_stagger_armor-stumble.ogg",
+        "size": 9855,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/hits/sh_fantasy_stagger_armor-stumble.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/hits/sh_fantasy_stagger_armor-stumble.ogg"
+      },
+      {
+        "id": "sh_fantasy_discover-area_quiet-glade",
+        "path": "sfx/loot/sh_fantasy_discover-area_quiet-glade.ogg",
+        "size": 20023,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/loot/sh_fantasy_discover-area_quiet-glade.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/loot/sh_fantasy_discover-area_quiet-glade.ogg"
+      },
+      {
+        "id": "sh_fantasy_item-drop_wooden-item",
+        "path": "sfx/loot/sh_fantasy_item-drop_wooden-item.ogg",
+        "size": 11806,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/loot/sh_fantasy_item-drop_wooden-item.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/loot/sh_fantasy_item-drop_wooden-item.ogg"
+      },
+      {
+        "id": "sh_fantasy_legendary-reward_ancient-crown",
+        "path": "sfx/loot/sh_fantasy_legendary-reward_ancient-crown.ogg",
+        "size": 22420,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/loot/sh_fantasy_legendary-reward_ancient-crown.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/loot/sh_fantasy_legendary-reward_ancient-crown.ogg"
+      },
+      {
+        "id": "sh_fantasy_portal-open_crystal-arch",
+        "path": "sfx/loot/sh_fantasy_portal-open_crystal-arch.ogg",
+        "size": 14953,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/loot/sh_fantasy_portal-open_crystal-arch.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/loot/sh_fantasy_portal-open_crystal-arch.ogg"
+      },
+      {
+        "id": "sh_fantasy_rare-reward_emerald-arc",
+        "path": "sfx/loot/sh_fantasy_rare-reward_emerald-arc.ogg",
+        "size": 14921,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/loot/sh_fantasy_rare-reward_emerald-arc.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/loot/sh_fantasy_rare-reward_emerald-arc.ogg"
+      },
+      {
+        "id": "sh_fantasy_secret-revealed_puzzle-solved",
+        "path": "sfx/loot/sh_fantasy_secret-revealed_puzzle-solved.ogg",
+        "size": 17379,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/loot/sh_fantasy_secret-revealed_puzzle-solved.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/loot/sh_fantasy_secret-revealed_puzzle-solved.ogg"
+      },
+      {
+        "id": "sh_fantasy_draw-blade_long-draw",
+        "path": "sfx/melee/sh_fantasy_draw-blade_long-draw.ogg",
+        "size": 12708,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/melee/sh_fantasy_draw-blade_long-draw.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/melee/sh_fantasy_draw-blade_long-draw.ogg"
+      },
+      {
+        "id": "sh_fantasy_heavy-cleave_longsword",
+        "path": "sfx/melee/sh_fantasy_heavy-cleave_longsword.ogg",
+        "size": 9021,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/melee/sh_fantasy_heavy-cleave_longsword.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/melee/sh_fantasy_heavy-cleave_longsword.ogg"
+      },
+      {
+        "id": "sh_fantasy_light-cut_short-sword",
+        "path": "sfx/melee/sh_fantasy_light-cut_short-sword.ogg",
+        "size": 8836,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/melee/sh_fantasy_light-cut_short-sword.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/melee/sh_fantasy_light-cut_short-sword.ogg"
+      },
+      {
+        "id": "sh_fantasy_sheathe-blade_metal-mouth",
+        "path": "sfx/melee/sh_fantasy_sheathe-blade_metal-mouth.ogg",
+        "size": 10774,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/melee/sh_fantasy_sheathe-blade_metal-mouth.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/melee/sh_fantasy_sheathe-blade_metal-mouth.ogg"
+      },
+      {
+        "id": "sh_fantasy_steel-parry_thin-blade",
+        "path": "sfx/melee/sh_fantasy_steel-parry_thin-blade.ogg",
+        "size": 9579,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/melee/sh_fantasy_steel-parry_thin-blade.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/melee/sh_fantasy_steel-parry_thin-blade.ogg"
+      },
+      {
+        "id": "sh_fantasy_twin-blade-combo_quick-riposte",
+        "path": "sfx/melee/sh_fantasy_twin-blade-combo_quick-riposte.ogg",
+        "size": 13942,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/melee/sh_fantasy_twin-blade-combo_quick-riposte.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/melee/sh_fantasy_twin-blade-combo_quick-riposte.ogg"
+      },
+      {
+        "id": "sh_fantasy_grass-step_tall-grass",
+        "path": "sfx/movement/sh_fantasy_grass-step_tall-grass.ogg",
+        "size": 5629,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/movement/sh_fantasy_grass-step_tall-grass.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/movement/sh_fantasy_grass-step_tall-grass.ogg"
+      },
+      {
+        "id": "sh_fantasy_move-or-land_sidestep",
+        "path": "sfx/movement/sh_fantasy_move-or-land_sidestep.ogg",
+        "size": 10358,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/movement/sh_fantasy_move-or-land_sidestep.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/movement/sh_fantasy_move-or-land_sidestep.ogg"
+      },
+      {
+        "id": "sh_fantasy_puddle-step_shallow",
+        "path": "sfx/movement/sh_fantasy_puddle-step_shallow.ogg",
+        "size": 8900,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/movement/sh_fantasy_puddle-step_shallow.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/movement/sh_fantasy_puddle-step_shallow.ogg"
+      },
+      {
+        "id": "sh_fantasy_snow-step_wet-snow",
+        "path": "sfx/movement/sh_fantasy_snow-step_wet-snow.ogg",
+        "size": 5706,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/movement/sh_fantasy_snow-step_wet-snow.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/movement/sh_fantasy_snow-step_wet-snow.ogg"
+      },
+      {
+        "id": "sh_fantasy_stone-step_rock-shelf",
+        "path": "sfx/movement/sh_fantasy_stone-step_rock-shelf.ogg",
+        "size": 5696,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/movement/sh_fantasy_stone-step_rock-shelf.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/movement/sh_fantasy_stone-step_rock-shelf.ogg"
+      },
+      {
+        "id": "sh_fantasy_wood-step_bridge",
+        "path": "sfx/movement/sh_fantasy_wood-step_bridge.ogg",
+        "size": 6318,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/movement/sh_fantasy_wood-step_bridge.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/movement/sh_fantasy_wood-step_bridge.ogg"
+      },
+      {
+        "id": "sh_fantasy_arrow-impact_wooden-shield",
+        "path": "sfx/projectiles/sh_fantasy_arrow-impact_wooden-shield.ogg",
+        "size": 9187,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/projectiles/sh_fantasy_arrow-impact_wooden-shield.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/projectiles/sh_fantasy_arrow-impact_wooden-shield.ogg"
+      },
+      {
+        "id": "sh_fantasy_arrow-release_heavy-shaft",
+        "path": "sfx/projectiles/sh_fantasy_arrow-release_heavy-shaft.ogg",
+        "size": 10256,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/projectiles/sh_fantasy_arrow-release_heavy-shaft.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/projectiles/sh_fantasy_arrow-release_heavy-shaft.ogg"
+      },
+      {
+        "id": "sh_fantasy_bolt-deflect_plate",
+        "path": "sfx/projectiles/sh_fantasy_bolt-deflect_plate.ogg",
+        "size": 8137,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/projectiles/sh_fantasy_bolt-deflect_plate.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/projectiles/sh_fantasy_bolt-deflect_plate.ogg"
+      },
+      {
+        "id": "sh_fantasy_bow-draw_yew-longbow",
+        "path": "sfx/projectiles/sh_fantasy_bow-draw_yew-longbow.ogg",
+        "size": 10067,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/projectiles/sh_fantasy_bow-draw_yew-longbow.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/projectiles/sh_fantasy_bow-draw_yew-longbow.ogg"
+      },
+      {
+        "id": "sh_fantasy_sling-stone_low-orbit",
+        "path": "sfx/projectiles/sh_fantasy_sling-stone_low-orbit.ogg",
+        "size": 10771,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/projectiles/sh_fantasy_sling-stone_low-orbit.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/projectiles/sh_fantasy_sling-stone_low-orbit.ogg"
+      },
+      {
+        "id": "sh_fantasy_throwing-knife_close-pass",
+        "path": "sfx/projectiles/sh_fantasy_throwing-knife_close-pass.ogg",
+        "size": 11035,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/projectiles/sh_fantasy_throwing-knife_close-pass.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/projectiles/sh_fantasy_throwing-knife_close-pass.ogg"
+      },
+      {
+        "id": "armor-light",
+        "path": "sfx/ui_combat/armor-light.ogg",
+        "size": 10665,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/armor-light.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/armor-light.ogg"
+      },
+      {
+        "id": "beads",
+        "path": "sfx/ui_combat/beads.ogg",
+        "size": 12908,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/beads.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/beads.ogg"
+      },
+      {
+        "id": "bite-small",
+        "path": "sfx/ui_combat/bite-small.ogg",
+        "size": 11766,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/bite-small.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/bite-small.ogg"
+      },
+      {
+        "id": "bite-small2",
+        "path": "sfx/ui_combat/bite-small2.ogg",
+        "size": 10316,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/bite-small2.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/bite-small2.ogg"
+      },
+      {
+        "id": "bite-small3",
+        "path": "sfx/ui_combat/bite-small3.ogg",
+        "size": 13375,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/bite-small3.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/bite-small3.ogg"
+      },
+      {
+        "id": "bottle",
+        "path": "sfx/ui_combat/bottle.ogg",
+        "size": 10247,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/bottle.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/bottle.ogg"
+      },
+      {
+        "id": "bubble",
+        "path": "sfx/ui_combat/bubble.ogg",
+        "size": 11913,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/bubble.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/bubble.ogg"
+      },
+      {
+        "id": "bubble2",
+        "path": "sfx/ui_combat/bubble2.ogg",
+        "size": 11362,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/bubble2.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/bubble2.ogg"
+      },
+      {
+        "id": "bubble3",
+        "path": "sfx/ui_combat/bubble3.ogg",
+        "size": 17088,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/bubble3.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/bubble3.ogg"
+      },
+      {
+        "id": "burp",
+        "path": "sfx/ui_combat/burp.ogg",
+        "size": 18696,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/burp.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/burp.ogg"
+      },
+      {
+        "id": "chainmail1",
+        "path": "sfx/ui_combat/chainmail1.ogg",
+        "size": 10914,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/chainmail1.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/chainmail1.ogg"
+      },
+      {
+        "id": "chainmail2",
+        "path": "sfx/ui_combat/chainmail2.ogg",
+        "size": 12189,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/chainmail2.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/chainmail2.ogg"
+      },
+      {
+        "id": "cloth-heavy",
+        "path": "sfx/ui_combat/cloth-heavy.ogg",
+        "size": 8858,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/cloth-heavy.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/cloth-heavy.ogg"
+      },
+      {
+        "id": "cloth",
+        "path": "sfx/ui_combat/cloth.ogg",
+        "size": 9950,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/cloth.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/cloth.ogg"
+      },
+      {
+        "id": "coin",
+        "path": "sfx/ui_combat/coin.ogg",
+        "size": 16084,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/coin.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/coin.ogg"
+      },
+      {
+        "id": "coin2",
+        "path": "sfx/ui_combat/coin2.ogg",
+        "size": 23095,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/coin2.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/coin2.ogg"
+      },
+      {
+        "id": "coin3",
+        "path": "sfx/ui_combat/coin3.ogg",
+        "size": 10782,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/coin3.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/coin3.ogg"
+      },
+      {
+        "id": "door",
+        "path": "sfx/ui_combat/door.ogg",
+        "size": 18478,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/door.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/door.ogg"
+      },
+      {
+        "id": "giant1",
+        "path": "sfx/ui_combat/giant1.ogg",
+        "size": 12162,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/giant1.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/giant1.ogg"
+      },
+      {
+        "id": "giant2",
+        "path": "sfx/ui_combat/giant2.ogg",
+        "size": 13429,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/giant2.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/giant2.ogg"
+      },
+      {
+        "id": "giant3",
+        "path": "sfx/ui_combat/giant3.ogg",
+        "size": 11245,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/giant3.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/giant3.ogg"
+      },
+      {
+        "id": "giant4",
+        "path": "sfx/ui_combat/giant4.ogg",
+        "size": 10793,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/giant4.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/giant4.ogg"
+      },
+      {
+        "id": "giant5",
+        "path": "sfx/ui_combat/giant5.ogg",
+        "size": 12067,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/giant5.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/giant5.ogg"
+      },
+      {
+        "id": "interface1",
+        "path": "sfx/ui_combat/interface1.ogg",
+        "size": 6610,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/interface1.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/interface1.ogg"
+      },
+      {
+        "id": "interface2",
+        "path": "sfx/ui_combat/interface2.ogg",
+        "size": 8627,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/interface2.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/interface2.ogg"
+      },
+      {
+        "id": "interface3",
+        "path": "sfx/ui_combat/interface3.ogg",
+        "size": 8775,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/interface3.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/interface3.ogg"
+      },
+      {
+        "id": "interface4",
+        "path": "sfx/ui_combat/interface4.ogg",
+        "size": 9926,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/interface4.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/interface4.ogg"
+      },
+      {
+        "id": "interface5",
+        "path": "sfx/ui_combat/interface5.ogg",
+        "size": 10387,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/interface5.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/interface5.ogg"
+      },
+      {
+        "id": "interface6",
+        "path": "sfx/ui_combat/interface6.ogg",
+        "size": 10077,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/interface6.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/interface6.ogg"
+      },
+      {
+        "id": "magic1",
+        "path": "sfx/ui_combat/magic1.ogg",
+        "size": 12907,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/magic1.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/magic1.ogg"
+      },
+      {
+        "id": "metal-ringing",
+        "path": "sfx/ui_combat/metal-ringing.ogg",
+        "size": 10298,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/metal-ringing.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/metal-ringing.ogg"
+      },
+      {
+        "id": "metal-small1",
+        "path": "sfx/ui_combat/metal-small1.ogg",
+        "size": 7253,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/metal-small1.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/metal-small1.ogg"
+      },
+      {
+        "id": "metal-small2",
+        "path": "sfx/ui_combat/metal-small2.ogg",
+        "size": 8485,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/metal-small2.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/metal-small2.ogg"
+      },
+      {
+        "id": "metal-small3",
+        "path": "sfx/ui_combat/metal-small3.ogg",
+        "size": 9684,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/metal-small3.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/metal-small3.ogg"
+      },
+      {
+        "id": "mnstr1",
+        "path": "sfx/ui_combat/mnstr1.ogg",
+        "size": 9533,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/mnstr1.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/mnstr1.ogg"
+      },
+      {
+        "id": "mnstr10",
+        "path": "sfx/ui_combat/mnstr10.ogg",
+        "size": 11081,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/mnstr10.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/mnstr10.ogg"
+      },
+      {
+        "id": "mnstr11",
+        "path": "sfx/ui_combat/mnstr11.ogg",
+        "size": 13654,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/mnstr11.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/mnstr11.ogg"
+      },
+      {
+        "id": "mnstr12",
+        "path": "sfx/ui_combat/mnstr12.ogg",
+        "size": 9618,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/mnstr12.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/mnstr12.ogg"
+      },
+      {
+        "id": "mnstr13",
+        "path": "sfx/ui_combat/mnstr13.ogg",
+        "size": 11409,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/mnstr13.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/mnstr13.ogg"
+      },
+      {
+        "id": "mnstr14",
+        "path": "sfx/ui_combat/mnstr14.ogg",
+        "size": 13792,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/ui_combat/mnstr14.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/ui_combat/mnstr14.ogg"
+      },
+      {
+        "id": "sh_fantasy_blessing_agility",
+        "path": "sfx/wards/sh_fantasy_blessing_agility.ogg",
+        "size": 16647,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/wards/sh_fantasy_blessing_agility.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/wards/sh_fantasy_blessing_agility.ogg"
+      },
+      {
+        "id": "sh_fantasy_curse_hex",
+        "path": "sfx/wards/sh_fantasy_curse_hex.ogg",
+        "size": 15430,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/wards/sh_fantasy_curse_hex.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/wards/sh_fantasy_curse_hex.ogg"
+      },
+      {
+        "id": "sh_fantasy_heal_herbal-glow",
+        "path": "sfx/wards/sh_fantasy_heal_herbal-glow.ogg",
+        "size": 14860,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/wards/sh_fantasy_heal_herbal-glow.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/wards/sh_fantasy_heal_herbal-glow.ogg"
+      },
+      {
+        "id": "sh_fantasy_revive_spirit-call",
+        "path": "sfx/wards/sh_fantasy_revive_spirit-call.ogg",
+        "size": 21543,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/wards/sh_fantasy_revive_spirit-call.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/wards/sh_fantasy_revive_spirit-call.ogg"
+      },
+      {
+        "id": "sh_fantasy_shield-raise_sanctuary",
+        "path": "sfx/wards/sh_fantasy_shield-raise_sanctuary.ogg",
+        "size": 13862,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/wards/sh_fantasy_shield-raise_sanctuary.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/wards/sh_fantasy_shield-raise_sanctuary.ogg"
+      },
+      {
+        "id": "sh_fantasy_shield-shatter_bronze-dome",
+        "path": "sfx/wards/sh_fantasy_shield-shatter_bronze-dome.ogg",
+        "size": 13567,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/sfx/wards/sh_fantasy_shield-shatter_bronze-dome.ogg",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/sfx/wards/sh_fantasy_shield-shatter_bronze-dome.ogg"
+      }
+    ],
+    "tilesets": [
+      {
+        "id": "city_oestridel_town-square_0",
+        "path": "tilesets/extra/city_oestridel_town-square_0.png",
+        "size": 1095486,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/city_oestridel_town-square_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/city_oestridel_town-square_0.png"
+      },
+      {
+        "id": "DENZI_CC0_32x32_tileset",
+        "path": "tilesets/extra/DENZI_CC0_32x32_tileset.png",
+        "size": 469424,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/DENZI_CC0_32x32_tileset.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/DENZI_CC0_32x32_tileset.png"
+      },
+      {
+        "id": "Example3_0",
+        "path": "tilesets/extra/Example3_0.png",
+        "size": 114050,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/Example3_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/Example3_0.png"
+      },
+      {
+        "id": "goblin_keep05",
+        "path": "tilesets/extra/goblin_keep05.png",
+        "size": 94742,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/goblin_keep05.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/goblin_keep05.png"
+      },
+      {
+        "id": "house_pixel_2",
+        "path": "tilesets/extra/house_pixel_2.png",
+        "size": 282443,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/house_pixel_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/house_pixel_2.png"
+      },
+      {
+        "id": "hyptosis_sprites-and-tiles-for-you",
+        "path": "tilesets/extra/hyptosis_sprites-and-tiles-for-you.png",
+        "size": 166345,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/hyptosis_sprites-and-tiles-for-you.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/hyptosis_sprites-and-tiles-for-you.png"
+      },
+      {
+        "id": "hyptosis_sprites-and-tiles-for-you_0",
+        "path": "tilesets/extra/hyptosis_sprites-and-tiles-for-you_0.png",
+        "size": 166345,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/hyptosis_sprites-and-tiles-for-you_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/hyptosis_sprites-and-tiles-for-you_0.png"
+      },
+      {
+        "id": "hyptosis_til-art-batch-2",
+        "path": "tilesets/extra/hyptosis_til-art-batch-2.png",
+        "size": 352811,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/hyptosis_til-art-batch-2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/hyptosis_til-art-batch-2.png"
+      },
+      {
+        "id": "Icon_6",
+        "path": "tilesets/extra/Icon_6.png",
+        "size": 9078,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/Icon_6.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/Icon_6.png"
+      },
+      {
+        "id": "lpc-tileset-buildings",
+        "path": "tilesets/extra/lpc-tileset-buildings.png",
+        "size": 293717,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/lpc-tileset-buildings.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/lpc-tileset-buildings.png"
+      },
+      {
+        "id": "lpc-tileset-buildings_0",
+        "path": "tilesets/extra/lpc-tileset-buildings_0.png",
+        "size": 293717,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/lpc-tileset-buildings_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/lpc-tileset-buildings_0.png"
+      },
+      {
+        "id": "lpc-tileset-terrain-autumn",
+        "path": "tilesets/extra/lpc-tileset-terrain-autumn.png",
+        "size": 779206,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/lpc-tileset-terrain-autumn.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/lpc-tileset-terrain-autumn.png"
+      },
+      {
+        "id": "lpc-tileset-terrain-spring",
+        "path": "tilesets/extra/lpc-tileset-terrain-spring.png",
+        "size": 785189,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/lpc-tileset-terrain-spring.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/lpc-tileset-terrain-spring.png"
+      },
+      {
+        "id": "lpc-tileset-terrain-summer",
+        "path": "tilesets/extra/lpc-tileset-terrain-summer.png",
+        "size": 776439,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/lpc-tileset-terrain-summer.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/lpc-tileset-terrain-summer.png"
+      },
+      {
+        "id": "NewVersion_0",
+        "path": "tilesets/extra/NewVersion_0.png",
+        "size": 100447,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/NewVersion_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/NewVersion_0.png"
+      },
+      {
+        "id": "RPGfin_0_grey",
+        "path": "tilesets/extra/RPGfin_0_grey.png",
+        "size": 167622,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/RPGfin_0_grey.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/RPGfin_0_grey.png"
+      },
+      {
+        "id": "Slates_-_palettes",
+        "path": "tilesets/extra/Slates_-_palettes.png",
+        "size": 3042,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/Slates_-_palettes.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/Slates_-_palettes.png"
+      },
+      {
+        "id": "Slates_32x32px_orthogonal_tileset_by_Ivan_Voirol",
+        "path": "tilesets/extra/Slates_32x32px_orthogonal_tileset_by_Ivan_Voirol.png",
+        "size": 341601,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/Slates_32x32px_orthogonal_tileset_by_Ivan_Voirol.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/Slates_32x32px_orthogonal_tileset_by_Ivan_Voirol.png"
+      },
+      {
+        "id": "Slates_v.2_32x32px_orthogonal_tileset_by_ivan_voirol__1",
+        "path": "tilesets/extra/Slates_v.2_32x32px_orthogonal_tileset_by_Ivan_Voirol__1.png",
+        "size": 448910,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/Slates_v.2_32x32px_orthogonal_tileset_by_Ivan_Voirol__1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/Slates_v.2_32x32px_orthogonal_tileset_by_Ivan_Voirol__1.png"
+      },
+      {
+        "id": "srch_portraits_denzis-public-domain-art_DENZI_CC0_32x32_tileset",
+        "path": "tilesets/extra/srch_portraits_denzis-public-domain-art_DENZI_CC0_32x32_tileset.png",
+        "size": 469424,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/srch_portraits_denzis-public-domain-art_DENZI_CC0_32x32_tileset.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/srch_portraits_denzis-public-domain-art_DENZI_CC0_32x32_tileset.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_goblin_keep05",
+        "path": "tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_goblin_keep05.png",
+        "size": 94742,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_goblin_keep05.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_goblin_keep05.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you",
+        "path": "tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you.png",
+        "size": 166345,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you_0",
+        "path": "tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you_0.png",
+        "size": 166345,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_sprites-and-tiles-for-you_0.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_til-art-batch-2",
+        "path": "tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_til-art-batch-2.png",
+        "size": 352811,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_til-art-batch-2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_til-art-batch-2.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1",
+        "path": "tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1.png",
+        "size": 525029,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1.png"
+      },
+      {
+        "id": "srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1_0",
+        "path": "tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1_0.png",
+        "size": 525029,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/srch_portraits_lots-of-free-2d-tiles-and-sprites-by_hyptosis_tile-art-batch-1_0.png"
+      },
+      {
+        "id": "ZRPG5",
+        "path": "tilesets/extra/ZRPG5.png",
+        "size": 7427024,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/ZRPG5.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/ZRPG5.png"
+      },
+      {
+        "id": "ZRPGcastle_2",
+        "path": "tilesets/extra/ZRPGcastle_2.png",
+        "size": 310481,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/ZRPGcastle_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/ZRPGcastle_2.png"
+      },
+      {
+        "id": "ZRPGcolors",
+        "path": "tilesets/extra/ZRPGcolors.png",
+        "size": 2129,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/ZRPGcolors.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/ZRPGcolors.png"
+      },
+      {
+        "id": "ZRPGRocks2",
+        "path": "tilesets/extra/ZRPGRocks2.png",
+        "size": 315579,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/ZRPGRocks2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/ZRPGRocks2.png"
+      },
+      {
+        "id": "ZRPGtrees_0",
+        "path": "tilesets/extra/ZRPGtrees_0.png",
+        "size": 327074,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/extra/ZRPGtrees_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/extra/ZRPGtrees_0.png"
+      },
+      {
+        "id": "base_out_atlas",
+        "path": "tilesets/lpc_atlas/base_out_atlas.png",
+        "size": 215612,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_atlas/base_out_atlas.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_atlas/base_out_atlas.png"
+      },
+      {
+        "id": "terrain_atlas",
+        "path": "tilesets/lpc_atlas/terrain_atlas.png",
+        "size": 336363,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_atlas/terrain_atlas.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_atlas/terrain_atlas.png"
+      },
+      {
+        "id": "Exterior_Tiles",
+        "path": "tilesets/lpc_mz/Exterior_Tiles.png",
+        "size": 196270,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_mz/Exterior_Tiles.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_mz/Exterior_Tiles.png"
+      },
+      {
+        "id": "Interior",
+        "path": "tilesets/lpc_mz/Interior.png",
+        "size": 214084,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_mz/Interior.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_mz/Interior.png"
+      },
+      {
+        "id": "Interior_2",
+        "path": "tilesets/lpc_mz/Interior_2.png",
+        "size": 95324,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_mz/Interior_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_mz/Interior_2.png"
+      },
+      {
+        "id": "LPC_cliffs_grass",
+        "path": "tilesets/lpc_mz/LPC_cliffs_grass.png",
+        "size": 26791,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_mz/LPC_cliffs_grass.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_mz/LPC_cliffs_grass.png"
+      },
+      {
+        "id": "Outside_Objects",
+        "path": "tilesets/lpc_mz/Outside_Objects.png",
+        "size": 301779,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_mz/Outside_Objects.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_mz/Outside_Objects.png"
+      },
+      {
+        "id": "Terrain_and_Outside",
+        "path": "tilesets/lpc_mz/Terrain_and_Outside.png",
+        "size": 334980,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_mz/Terrain_and_Outside.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_mz/Terrain_and_Outside.png"
+      },
+      {
+        "id": "wateranimate2",
+        "path": "tilesets/lpc_mz/wateranimate2.png",
+        "size": 49553,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/tilesets/lpc_mz/wateranimate2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/tilesets/lpc_mz/wateranimate2.png"
+      }
+    ],
+    "ui": [
+      {
+        "id": "640x480_0",
+        "path": "ui/extra/640x480_0.png",
+        "size": 278583,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/640x480_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/640x480_0.png"
+      },
+      {
+        "id": "cursor_0",
+        "path": "ui/extra/cursor_0.png",
+        "size": 3491,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/cursor_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/cursor_0.png"
+      },
+      {
+        "id": "icons_0",
+        "path": "ui/extra/icons_0.png",
+        "size": 8818,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/icons_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/icons_0.png"
+      },
+      {
+        "id": "inventory_1",
+        "path": "ui/extra/inventory_1.png",
+        "size": 102898,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/inventory_1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/inventory_1.png"
+      },
+      {
+        "id": "mission_0",
+        "path": "ui/extra/mission_0.png",
+        "size": 129896,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/mission_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/mission_0.png"
+      },
+      {
+        "id": "srch_portraits_moderna-graphical-interface_640x480_0",
+        "path": "ui/extra/srch_portraits_moderna-graphical-interface_640x480_0.png",
+        "size": 278583,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/srch_portraits_moderna-graphical-interface_640x480_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/srch_portraits_moderna-graphical-interface_640x480_0.png"
+      },
+      {
+        "id": "srch_portraits_moderna-graphical-interface_cursor_0",
+        "path": "ui/extra/srch_portraits_moderna-graphical-interface_cursor_0.png",
+        "size": 3491,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/srch_portraits_moderna-graphical-interface_cursor_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/srch_portraits_moderna-graphical-interface_cursor_0.png"
+      },
+      {
+        "id": "srch_portraits_moderna-graphical-interface_icons_0",
+        "path": "ui/extra/srch_portraits_moderna-graphical-interface_icons_0.png",
+        "size": 8818,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/srch_portraits_moderna-graphical-interface_icons_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/srch_portraits_moderna-graphical-interface_icons_0.png"
+      },
+      {
+        "id": "srch_portraits_moderna-graphical-interface_inventory_1",
+        "path": "ui/extra/srch_portraits_moderna-graphical-interface_inventory_1.png",
+        "size": 102898,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/srch_portraits_moderna-graphical-interface_inventory_1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/srch_portraits_moderna-graphical-interface_inventory_1.png"
+      },
+      {
+        "id": "srch_portraits_moderna-graphical-interface_mission_0",
+        "path": "ui/extra/srch_portraits_moderna-graphical-interface_mission_0.png",
+        "size": 129896,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/srch_portraits_moderna-graphical-interface_mission_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/srch_portraits_moderna-graphical-interface_mission_0.png"
+      },
+      {
+        "id": "srch_portraits_moderna-graphical-interface_spells_0",
+        "path": "ui/extra/srch_portraits_moderna-graphical-interface_spells_0.png",
+        "size": 86226,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/srch_portraits_moderna-graphical-interface_spells_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/srch_portraits_moderna-graphical-interface_spells_0.png"
+      },
+      {
+        "id": "ui_2",
+        "path": "ui/extra/ui_2.png",
+        "size": 4865,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/ui_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/ui_2.png"
+      },
+      {
+        "id": "ui_preview_2",
+        "path": "ui/extra/ui_preview_2.png",
+        "size": 5296,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/ui_preview_2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/ui_preview_2.png"
+      },
+      {
+        "id": "ui_upscaled_0",
+        "path": "ui/extra/ui_upscaled_0.png",
+        "size": 5549,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/extra/ui_upscaled_0.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/extra/ui_upscaled_0.png"
+      },
+      {
+        "id": "gradients",
+        "path": "ui/rpg_gui/gradients.png",
+        "size": 2996,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpg_gui/gradients.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpg_gui/gradients.png"
+      },
+      {
+        "id": "paper_background",
+        "path": "ui/rpg_gui/paper_background.png",
+        "size": 413301,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpg_gui/paper_background.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpg_gui/paper_background.png"
+      },
+      {
+        "id": "RPG_GUI_v1",
+        "path": "ui/rpg_gui/RPG_GUI_v1.png",
+        "size": 262597,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpg_gui/RPG_GUI_v1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpg_gui/RPG_GUI_v1.png"
+      },
+      {
+        "id": "wood_background",
+        "path": "ui/rpg_gui/wood_background.png",
+        "size": 525673,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpg_gui/wood_background.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpg_gui/wood_background.png"
+      },
+      {
+        "id": "Balloon",
+        "path": "ui/rpgmz/Balloon.png",
+        "size": 17531,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/Balloon.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/Balloon.png"
+      },
+      {
+        "id": "ButtonSet",
+        "path": "ui/rpgmz/ButtonSet.png",
+        "size": 7570,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/ButtonSet.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/ButtonSet.png"
+      },
+      {
+        "id": "GameOver",
+        "path": "ui/rpgmz/GameOver.png",
+        "size": 56488,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/GameOver.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/GameOver.png"
+      },
+      {
+        "id": "IconSet",
+        "path": "ui/rpgmz/IconSet.png",
+        "size": 85541,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/IconSet.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/IconSet.png"
+      },
+      {
+        "id": "rpgmakerlogo",
+        "path": "ui/rpgmz/rpgmakerlogo.png",
+        "size": 15542,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/rpgmakerlogo.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/rpgmakerlogo.png"
+      },
+      {
+        "id": "Shadow1",
+        "path": "ui/rpgmz/Shadow1.png",
+        "size": 817,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/Shadow1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/Shadow1.png"
+      },
+      {
+        "id": "Shadow2",
+        "path": "ui/rpgmz/Shadow2.png",
+        "size": 447,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/Shadow2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/Shadow2.png"
+      },
+      {
+        "id": "srpgPath",
+        "path": "ui/rpgmz/srpgPath.png",
+        "size": 1642,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/srpgPath.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/srpgPath.png"
+      },
+      {
+        "id": "States",
+        "path": "ui/rpgmz/States.png",
+        "size": 48504,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/States.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/States.png"
+      },
+      {
+        "id": "Weapons1",
+        "path": "ui/rpgmz/Weapons1.png",
+        "size": 6000,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/Weapons1.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/Weapons1.png"
+      },
+      {
+        "id": "Weapons2",
+        "path": "ui/rpgmz/Weapons2.png",
+        "size": 5867,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/Weapons2.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/Weapons2.png"
+      },
+      {
+        "id": "Weapons3",
+        "path": "ui/rpgmz/Weapons3.png",
+        "size": 1907,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/Weapons3.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/Weapons3.png"
+      },
+      {
+        "id": "Window",
+        "path": "ui/rpgmz/Window.png",
+        "size": 2642,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/ui/rpgmz/Window.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/ui/rpgmz/Window.png"
+      }
+    ],
+    "zelda_like": [
+      {
+        "id": "cave",
+        "path": "zelda_like/cave.png",
+        "size": 14384,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/cave.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/cave.png"
+      },
+      {
+        "id": "character",
+        "path": "zelda_like/character.png",
+        "size": 10952,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/character.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/character.png"
+      },
+      {
+        "id": "font",
+        "path": "zelda_like/font.png",
+        "size": 2471,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/font.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/font.png"
+      },
+      {
+        "id": "Inner",
+        "path": "zelda_like/Inner.png",
+        "size": 17936,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/Inner.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/Inner.png"
+      },
+      {
+        "id": "log",
+        "path": "zelda_like/log.png",
+        "size": 4950,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/log.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/log.png"
+      },
+      {
+        "id": "NPC_test",
+        "path": "zelda_like/NPC_test.png",
+        "size": 1447,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/NPC_test.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/NPC_test.png"
+      },
+      {
+        "id": "objects",
+        "path": "zelda_like/objects.png",
+        "size": 24209,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/objects.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/objects.png"
+      },
+      {
+        "id": "Overworld",
+        "path": "zelda_like/Overworld.png",
+        "size": 100846,
+        "cdn_url": "https://cdn.jsdelivr.net/gh/ntagirov43-eng/rpg-mega-assets@main/zelda_like/Overworld.png",
+        "raw_url": "https://raw.githubusercontent.com/ntagirov43-eng/rpg-mega-assets/main/zelda_like/Overworld.png"
+      }
+    ]
+  },
+  "counts": {
+    "characters": 32,
+    "dawnlike": 36,
+    "dc32": 100,
+    "monsters": 11,
+    "music": 10,
+    "objects": 9,
+    "portraits": 9,
+    "sfx": 100,
+    "tilesets": 40,
+    "ui": 31,
+    "zelda_like": 8
+  },
+  "total_files": 386,
+  "total_mb": 40.7
+}
